@@ -31,18 +31,20 @@ I design and build everything from low-level D-Bus integrations and background d
 
 | Project | Description | Stack | Release |
 | :--- | :--- | :---: | :---: |
-| **[Echo Search](https://github.com/dezaetterg/echo-search)** | Application launcher, file search via Tracker, clipboard history, smart calculator and converters. | `GTK 4` `Layer Shell` `Python` | [![Version](https://img.shields.io/badge/release-v1.0.8-blue.svg?style=flat-square)](https://github.com/dezaetterg/echo-search/releases) |
-| **[Echo Settings](https://github.com/dezaetterg/echo-settings)** | Modular system control center and onboarding suite with multi-distro packages. | `Qt6` `PySide6` `D-Bus` | [![Version](https://img.shields.io/badge/release-v1.0.3-blue.svg?style=flat-square)](https://github.com/dezaetterg/echo-settings/releases) |
+| **[Echo Search](https://github.com/dezaetterg/echo-search)** | Application launcher, file search via Tracker, clipboard history, smart calculator and converters. | `GTK 4` `Layer Shell` `Python` | [![Version](https://img.shields.io/github/v/release/dezaetterg/echo-search?style=flat-square&label=release&color=blue)](https://github.com/dezaetterg/echo-search/releases) |
+| **[Echo Settings](https://github.com/dezaetterg/echo-settings)** | Modular system control center and onboarding suite with multi-distro packages. | `Qt6` `PySide6` `D-Bus` | [![Version](https://img.shields.io/github/v/release/dezaetterg/echo-settings?style=flat-square&label=release&color=blue)](https://github.com/dezaetterg/echo-settings/releases) |
+| **[Echo Weather](https://github.com/dezaetterg/echo-weather)** | Atmospheric meteorological desktop application with adaptive weather canvas and multi-model forecasts. | `GTK 4` `Cairo` `Python` | [![Version](https://img.shields.io/github/v/release/dezaetterg/echo-weather?style=flat-square&label=release&color=blue)](https://github.com/dezaetterg/echo-weather/releases) |
+| **[Echo Terminal Center](https://github.com/dezaetterg/echo-terminal-center)** | Terminal control center and system information utility with interactive hardware dashboards. | `Rust` `TUI` `Ratatui` | [![Version](https://img.shields.io/github/v/release/dezaetterg/echo-terminal-center?style=flat-square&label=release&color=blue)](https://github.com/dezaetterg/echo-terminal-center/releases) |
 
 ## Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,qt,gtk,c,cpp,linux,bash,git,github,css,arch,ubuntu" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,rust,qt,gtk,c,cpp,linux,bash,git,github,css,arch,ubuntu" alt="Tech Stack" />
 </div>
 
 <br/>
 
-* Languages and frameworks: Python, Qt6 / PySide6, GTK 4, C, C++, Bash, CSS
+* Languages and frameworks: Python, Rust, Qt6 / PySide6, GTK 4, C, C++, Bash, CSS
 * Linux subsystems and protocols: D-Bus (Jeepney, dbus-next), GSettings, Wayland Layer Shell, X11, Tracker 3, PipeWire, NetworkManager
 * Packaging: Debian (.deb), RPM (.rpm), Arch Linux (PKGBUILD)
 
