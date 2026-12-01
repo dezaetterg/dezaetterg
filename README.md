@@ -5,11 +5,11 @@
 <br/>
 
 <a href="https://github.com/dezaetterg">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=32&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=520&lines=dezaetter;Echo+Linux+Desktop+Project;Native+GTK4+%26+Qt6+Interfaces" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=32&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=560&lines=dezaetter;Echo+Ecosystem+%26+TakeWeb+Browser;Native+GTK4%2C+WebKitGTK+%26+Qt6+on+Linux" alt="Typing SVG" />
 </a>
 
 <p>
-Building native desktop environments, system tools and fluid interfaces for Linux.
+Building a privacy-focused Linux web browser, native desktop tools, and fluid GTK4 / Qt6 interfaces.
 </p>
 
 <p>
@@ -23,14 +23,15 @@ Building native desktop environments, system tools and fluid interfaces for Linu
 
 ## About
 
-I am an independent developer focusing on Linux desktop ergonomics and modern visual design. My primary focus is the Echo ecosystem: creating fast, native tools with a refined Liquid Glass aesthetic that make Linux comfortable for daily use.
+I am an independent developer focusing on Linux desktop ergonomics, privacy, and modern visual design. Alongside the **Echo** desktop ecosystem, I build **[TakeWeb](https://github.com/dezaetterg/take-web)** — an independent Linux web browser written in Rust with GTK4, Libadwaita, and WebKitGTK 6.0.
 
-I design and build everything from low-level D-Bus integrations and background daemons to custom GTK4 and Qt6 interfaces.
+My work spans from browser internals (`adblock-rust`, Bubblewrap sandboxing, anti-fingerprinting, offline Bergamot WASM translation, SQLite/FTS5 storage) to low-level D-Bus integrations, background daemons, and custom GTK4 and Qt6 interfaces.
 
 ## Projects
 
 | Project | Description | Stack | Release |
 | :--- | :--- | :---: | :---: |
+| **[TakeWeb](https://github.com/dezaetterg/take-web)** | Independent privacy-focused Linux web browser with tracker/ad blocking, offline WASM translation, WebApp mode and vertical tabs. | `Rust` `GTK 4` `WebKitGTK` | [![Version](https://img.shields.io/github/v/release/dezaetterg/take-web?style=flat-square&label=release&color=blue)](https://github.com/dezaetterg/take-web/releases) |
 | **[Echo Search](https://github.com/dezaetterg/echo-search)** | Application launcher, file search via Tracker, clipboard history, smart calculator and converters. | `GTK 4` `Layer Shell` `Python` | [![Version](https://img.shields.io/github/v/release/dezaetterg/echo-search?style=flat-square&label=release&color=blue)](https://github.com/dezaetterg/echo-search/releases) |
 | **[Echo Settings](https://github.com/dezaetterg/echo-settings)** | Modular system control center and onboarding suite with multi-distro packages. | `Qt6` `PySide6` `D-Bus` | [![Version](https://img.shields.io/github/v/release/dezaetterg/echo-settings?style=flat-square&label=release&color=blue)](https://github.com/dezaetterg/echo-settings/releases) |
 | **[Echo Weather](https://github.com/dezaetterg/echo-weather)** | Atmospheric meteorological desktop application with adaptive weather canvas and multi-model forecasts. | `GTK 4` `Cairo` `Python` | [![Version](https://img.shields.io/github/v/release/dezaetterg/echo-weather?style=flat-square&label=release&color=blue)](https://github.com/dezaetterg/echo-weather/releases) |
@@ -39,14 +40,17 @@ I design and build everything from low-level D-Bus integrations and background d
 ## Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,qt,gtk,c,cpp,linux,bash,git,github,css,arch,ubuntu" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=rust,gtk" alt="Rust & GTK" />
+  <img src="webkitgtk.svg" width="48" height="48" alt="WebKitGTK" title="WebKitGTK 6.0" />
+  <img src="https://skillicons.dev/icons?i=sqlite,wasm,js,html,css,python,qt,linux,git,arch,ubuntu" alt="Tech Stack" />
 </div>
 
 <br/>
 
-* Languages and frameworks: Python, Rust, Qt6 / PySide6, GTK 4, C, C++, Bash, CSS
-* Linux subsystems and protocols: D-Bus (Jeepney, dbus-next), GSettings, Wayland Layer Shell, X11, Tracker 3, PipeWire, NetworkManager
-* Packaging: Debian (.deb), RPM (.rpm), Arch Linux (PKGBUILD)
+* Languages and frameworks: Rust, GTK 4 / Libadwaita, WebKitGTK 6.0, JavaScript, WebAssembly (WASM), HTML, CSS, Python, Qt6 / PySide6
+* Browser internals and data: `rusqlite` (SQLite WAL / FTS5), `libsoup3`, `gio` / `glib`, `mimalloc`, `adblock-rust`, Bubblewrap (`bwrap`) sandboxing, anti-fingerprinting extensions, GStreamer
+* Linux subsystems and protocols: Wayland, X11, D-Bus (Jeepney, dbus-next), GSettings, Layer Shell, Tracker 3, PipeWire, NetworkManager
+* Packaging: Debian (.deb), RPM (.rpm / .spec), Arch Linux (PKGBUILD), Portable tar.gz
 
 ## Activity
 
